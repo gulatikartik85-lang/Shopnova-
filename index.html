@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHOPNOVA – Everything You Love, One Shopping Place</title>
+<meta name="theme-color" content="#6d28d9">
+<style>
+:root{--p:#6d28d9;--p2:#8b5cf6;--l:#f5f3ff;--t:#1f1535}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#faf9ff;color:var(--t);font-family:system-ui,Segoe UI,Roboto,sans-serif;padding-bottom:70px}
+#app{max-width:900px;margin:auto}
+.hd{position:sticky;top:0;z-index:20;background:linear-gradient(135deg,var(--p),var(--p2));padding:10px 12px;color:#fff;box-shadow:0 4px 16px #6d28d955}
+.logo{font-weight:800;font-size:20px;letter-spacing:1px;cursor:pointer}.logo b{color:#fde68a}
+.sb{display:flex;margin-top:8px;background:#fff;border-radius:12px;overflow:hidden}
+.sb input{flex:1;border:0;padding:11px;font:inherit;outline:0}.sb button{border:0;background:#fff;padding:0 14px;font-size:16px}
+.pg{padding:12px;animation:fi .3s}@keyframes fi{from{opacity:0;transform:translateY(8px)}}
+h3{margin:18px 0 8px;font-size:17px}
+.row{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.ban{min-width:85%;border-radius:16px;padding:18px;color:#fff;font-weight:700;display:flex;justify-content:space-between;align-items:center;font-size:18px}
+.ban small{display:block;font-weight:400;font-size:13px;opacity:.9}.ban span{font-size:44px}
+.cat{min-width:78px;text-align:center;background:#fff;border-radius:14px;padding:10px 6px;font-size:12px;box-shadow:0 2px 10px #6d28d91a;cursor:pointer}.cat i{display:block;font-style:normal;font-size:26px}
+.gr{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:620px){.gr{grid-template-columns:repeat(4,1fr)}}
+.pc{background:#fff;border-radius:16px;padding:10px;box-shadow:0 3px 14px #6d28d91f;cursor:pointer;position:relative;transition:.2s}.pc:hover{transform:translateY(-3px)}
+.im{height:110px;border-radius:12px;background:linear-gradient(135deg,#ede9fe,#ddd6fe);display:flex;align-items:center;justify-content:center;font-size:52px;overflow:hidden}.im img{width:100%;height:100%;object-fit:cover}
+.pc h4{margin:8px 0 2px;font-size:13px;height:34px;overflow:hidden}
+.pr{font-weight:800}.mrp{text-decoration:line-through;opacity:.5;font-size:12px;margin:0 4px}.off{color:#16a34a;font-size:12px;font-weight:700}
+.st{color:#f59e0b;font-size:12px}.hb{position:absolute;top:8px;right:8px;background:#fff;border:0;border-radius:50%;width:30px;height:30px;font-size:15px;box-shadow:0 2px 6px #0003}
+.tag{position:absolute;top:8px;left:8px;background:#fde68a;font-size:10px;padding:2px 6px;border-radius:6px;font-weight:700}
+button.b{border:0;border-radius:12px;padding:12px 16px;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;font:inherit;font-weight:600;cursor:pointer;width:100%;margin:5px 0}
+button.o{background:#fff;color:var(--p);border:2px solid var(--p)}button.r{background:#dc2626}button.s{width:auto;padding:6px 12px;margin:0;font-size:13px}
+.card{background:#fff;border-radius:16px;padding:14px;margin:10px 0;box-shadow:0 3px 14px #6d28d91a}
+input,select,textarea{width:100%;padding:11px;border:1.5px solid #ddd6fe;border-radius:10px;font:inherit;margin:4px 0;background:#fff}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:8px 0;box-shadow:0 -4px 18px #6d28d92a;z-index:30;max-width:900px;margin:auto}
+.nav div{text-align:center;font-size:11px;cursor:pointer;color:#6b7280;position:relative}.nav div.a{color:var(--p);font-weight:700}.nav i{display:block;font-style:normal;font-size:20px}
+.nav sup{position:absolute;top:-4px;right:-2px;background:#dc2626;color:#fff;border-radius:8px;padding:0 5px;font-size:10px}
+.ad{border:1px dashed #a78bfa;border-radius:12px;padding:16px;text-align:center;font-size:12px;color:#7c3aed;margin:12px 0;background:#f5f3ff}
+#m{position:fixed;inset:0;background:#000a;z-index:60;display:flex;align-items:flex-end;justify-content:center}
+#mb{background:#fff;width:100%;max-width:600px;max-height:90vh;overflow:auto;border-radius:22px 22px 0 0;padding:16px}
+.sp{display:flex;justify-content:space-between;padding:5px 0}.flex{display:flex;gap:8px;align-items:center}
+.step{display:flex;justify-content:space-between;margin:10px 0;font-size:10px;text-align:center}.step div{flex:1;opacity:.4}.step div.on{opacity:1;color:var(--p);font-weight:700}.step i{display:block;width:14px;height:14px;border-radius:50%;background:#c4b5fd;margin:0 auto 3px}.step .on i{background:var(--p)}
+.tb{display:flex;gap:6px;overflow-x:auto;margin-bottom:8px}.tb button{white-space:nowrap}
+table{width:100%;font-size:12px;border-collapse:collapse}td,th{padding:6px;border-bottom:1px solid #eee;text-align:left}
+.bar{height:10px;background:linear-gradient(90deg,var(--p),var(--p2));border-radius:6px}
+.msg{padding:8px 12px;border-radius:14px;margin:4px 0;max-width:85%;font-size:14px}.me{background:var(--p);color:#fff;margin-left:auto}.bot{background:var(--l)}
+#toast{position:fixed;top:70px;left:50%;transform:translateX(-50%);background:#1f1535;color:#fff;padding:10px 16px;border-radius:12px;z-index:99;font-size:14px}
+</style></head><body><div id="app"></div><div id="m" style="display:none"><div id="mb"></div></div>
+<script>
+/* ===== CONFIG – apni details daalo ===== */
+const CFG={UPI:"yourupi@bank",RZP:"",ADMOB_NOTE:"Android APK me AdMob plugin lagega",SUPPORT:"support@shopnova.com"};
+/* ======================================= */
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=n=>"₹"+Math.round(n).toLocaleString("en-IN");
+const CATS=[["Fashion","👗"],["Electronics","💻"],["Mobiles","📱"],["Shoes","👟"],["Beauty","💄"],["Home & Kitchen","🍳"],["Watches","⌚"],["Sports","🏋️"]];
+const SEED=[["Cotton Casual Shirt","UrbanFit","👔",699,1499],["Floral Summer Dress","Veda","👗",999,2199],["Slim Fit Jeans","DenimCo","👖",1099,2499],
+["Wireless Earbuds","SoundX","🎧",1499,3999],["Smart LED TV 43in","VisionPro","📺",21999,32999],["Laptop 15 i5","NovaBook","💻",42999,59999],
+["5G Smartphone 128GB","Zenith","📱",15999,21999],["Fast Charger 33W","VoltPlus","🔌",499,1299],["Armor Phone Case","ShieldIt","📲",299,799],
+["Running Shoes","StrideX","👟",1799,3499],["Leather Sneakers","UrbanFit","👞",2299,4299],["Sports Sandals","Flexi","🩴",699,1299],
+["Matte Lipstick","GlowUp","💄",349,699],["Vitamin C Serum","Dermio","🧴",599,1199],["Beard Trimmer","GroomPro","🪒",1099,2299],
+["Non-Stick Cookware Set","ChefMate","🍳",1599,3299],["Mixer Grinder 750W","KitchenKing","🥤",2499,4499],["Cozy Bedsheet Set","HomeLoom","🛏️",899,1999],
+["Smart Watch Pro","Zenith","⌚",2999,7999],["Analog Classic Watch","Timex","🕰️",1499,2999],["Fitness Band","PulseX","⌚",1299,2999],
+["Yoga Mat 6mm","FlexFit","🧘",599,1299],["Dumbbell Set 10kg","IronCore","🏋️",1299,2499],["Football Size 5","KickOff","⚽",499,999]];
+const STAT=["Placed","Packed","Shipped","Out for Delivery","Delivered"];
+let DB,ST={v:"home",a:null,q:"",cat:"",sort:"",max:0,cp:null,pts:0,pay:"cod",adr:0,tab:"products"};
+function seed(){const P=SEED.map((s,i)=>({id:i+1,name:s[0],brand:s[1],em:s[2],price:s[3],mrp:s[4],cat:CATS[Math.floor(i/3)][0],img:"",stock:50,rating:+(3.8+(i%12)/10).toFixed(1),rev:[{u:"Verified Buyer",t:"Great quality, value for money!",r:5}],desc:s[0]+" by "+s[1]+". Premium quality, 1-year warranty, easy 7-day returns, free delivery above ₹499.",spons:i==4||i==18,aff:i==7||i==20?"https://example.com/?ref=YOURID":"",at:i}));
+ return{products:P,users:[{id:1,name:"Admin",email:"admin@shopnova.com",hash:"",role:"admin",pts:0,adr:[],ref:"NOVAADMIN"}],orders:[],session:0,cart:[],wish:[],
+ banners:[{t:"Mega Sale – Up to 60% OFF",s:"Use code WELCOME10",em:"🔥",c:"#6d28d9,#a855f7"},{t:"Electronics Fest",s:"Earbuds, TVs, Laptops",em:"🎧",c:"#4f46e5,#7c3aed"},{t:"Refer & Earn ₹50",s:"Share your code",em:"🎁",c:"#c026d3,#8b5cf6"}],
+ coupons:{WELCOME10:{t:"p",v:10,min:0},SAVE200:{t:"f",v:200,min:2000},NOVA50:{t:"f",v:50,min:500}}}}
+function load(){try{DB=JSON.parse(localStorage.shopnova)}catch(e){}if(!DB)DB=seed();save()}
+function save(){try{localStorage.shopnova=JSON.stringify(DB)}catch(e){toast("Storage full – chhoti image use karo")}}
+const U=()=>DB.users.find(u=>u.id==DB.session),P=id=>DB.products.find(p=>p.id==id),dc=p=>Math.round((p.mrp-p.price)/p.mrp*100);
+async function hash(s){try{const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode("sn$"+s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}catch(e){return btoa("sn$"+s)}}
+function toast(t){const e=document.createElement("div");e.id="toast";e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),2200)}
+function notify(t){toast(t);try{if(window.Notification&&Notification.permission=="granted")new Notification("SHOPNOVA",{body:t})}catch(e){}}
+function modal(h){$("#mb").innerHTML=h;$("#m").style.display="flex"}function cm(){$("#m").style.display="none"}
+$("#m").onclick=e=>{if(e.target.id=="m")cm()};
+function go(v,a){ST.v=v;ST.a=a;cm();render();scrollTo(0,0)}
+function search(q){ST.q=q;ST.cat="";go("list")}
+const cartN=()=>DB.cart.reduce((a,c)=>a+c.q,0);
+function stars(r){return"★".repeat(Math.round(r))+"☆".repeat(5-Math.round(r))}
+function card(p){return`<div class="pc" onclick="go('p',${p.id})">${p.spons?'<span class="tag">Sponsored</span>':""}<button class="hb" onclick="event.stopPropagation();wish(${p.id})">${DB.wish.includes(p.id)?"❤️":"🤍"}</button><div class="im">${p.img?`<img src="${p.img}">`:p.em}</div><h4>${esc(p.name)}</h4><div class="st">${stars(p.rating)} ${p.rating}</div><div><span class="pr">${money(p.price)}</span><span class="mrp">${money(p.mrp)}</span><span class="off">${dc(p)}% off</span></div></div>`}
+const grid=l=>`<div class="gr">${l.map(card).join("")||"<p>Koi product nahi mila.</p>"}</div>`;
+function wish(id){const i=DB.wish.indexOf(id);i<0?DB.wish.push(id):DB.wish.splice(i,1);save();render()}
+function add(id,q=1,buy){const p=P(id),c=DB.cart.find(x=>x.id==id);if(c)c.q=Math.min(p.stock,c.q+q);else DB.cart.push({id,q});save();if(buy)go("cart");else{toast("Cart me add ho gaya ✔");render()}}
+function qty(id,d){const c=DB.cart.find(x=>x.id==id);c.q+=d;if(c.q<1)DB.cart=DB.cart.filter(x=>x.id!=id);save();render()}
+/* ---------- views ---------- */
+const V={};
+function left(){const e=new Date();e.setHours(24,0,0,0);const s=Math.floor((e-new Date())/1e3),f=n=>String(n).padStart(2,"0");return f(Math.floor(s/3600))+":"+f(Math.floor(s%3600/60))+":"+f(s%60)}
+setInterval(()=>{const e=$("#cd");if(e)e.textContent=left()},1000);
+V.home=()=>{const L=DB.products;const tr=[...L].sort((a,b)=>b.rating*b.rev.length-a.rating*a.rev.length).slice(0,6),fl=L.filter(p=>dc(p)>=45).slice(0,6),nw=[...L].sort((a,b)=>b.at-a.at).slice(0,6),sp=L.filter(p=>p.spons),br=[...new Set(L.map(p=>p.brand))];
+ return`<div class="pg"><div class="row">${DB.banners.map(b=>`<div class="ban" style="background:linear-gradient(135deg,${b.c})"><div>${esc(b.t)}<small>${esc(b.s)}</small></div><span>${b.em}</span></div>`).join("")}</div>
+ <h3>Categories</h3><div class="row">${CATS.map(c=>`<div class="cat" onclick="ST.cat='${c[0]}';ST.q='';go('list')"><i>${c[1]}</i>${c[0]}</div>`).join("")}</div>
+ <h3>⚡ Flash Sale – ends in <span id="cd" style="color:#dc2626">${left()}</span></h3>${grid(fl)}
+ <div class="ad">📢 Banner Ad Space (AdMob/AdSense) – ${CFG.ADMOB_NOTE}</div>
+ <h3>🔥 Trending</h3>${grid(tr)}<h3>⭐ Sponsored</h3>${grid(sp)}
+ <h3>Featured Brands</h3><div class="row">${br.map(b=>`<div class="cat" onclick="search('${b}')"><b>${b}</b></div>`).join("")}</div>
+ <h3>🆕 New Arrivals</h3>${grid(nw)}
+ <button class="b" onclick="rewardAd()">📺 Watch ad & earn 20 reward points</button>
+ <button class="b o" onclick="ai()">🤖 Ask AI Shopping Assistant</button></div>`};
+V.list=()=>{let l=DB.products.filter(p=>(!ST.cat||p.cat==ST.cat)&&(!ST.q||(p.name+p.brand+p.cat).toLowerCase().includes(ST.q.toLowerCase()))&&(!ST.max||p.price<=ST.max));
+ if(ST.sort=="lo")l.sort((a,b)=>a.price-b.price);if(ST.sort=="hi")l.sort((a,b)=>b.price-a.price);if(ST.sort=="rt")l.sort((a,b)=>b.rating-a.rating);if(ST.sort=="ds")l.sort((a,b)=>dc(b)-dc(a));
+ return`<div class="pg"><div class="card"><select onchange="ST.cat=this.value;render()"><option value="">All Categories</option>${CATS.map(c=>`<option ${ST.cat==c[0]?"selected":""}>${c[0]}</option>`).join("")}</select><div class="flex"><select onchange="ST.sort=this.value;render()"><option value="">Sort</option><option value="lo" ${ST.sort=="lo"?"selected":""}>Price: Low→High</option><option value="hi" ${ST.sort=="hi"?"selected":""}>Price: High→Low</option><option value="rt" ${ST.sort=="rt"?"selected":""}>Rating</option><option value="ds" ${ST.sort=="ds"?"selected":""}>Discount</option></select><input type="number" placeholder="Max ₹" value="${ST.max||""}" onchange="ST.max=+this.value;render()"></div></div>${grid(l)}</div>`};
+V.p=()=>{const p=P(ST.a);if(!p)return"";const rel=DB.products.filter(x=>x.cat==p.cat&&x.id!=p.id).slice(0,4),sm=DB.products.filter(x=>x.id!=p.id&&Math.abs(x.price-p.price)<p.price*.5&&x.cat!=p.cat).slice(0,4);
+ return`<div class="pg"><div class="card"><div class="im" style="height:220px;font-size:100px">${p.img?`<img src="${p.img}">`:p.em}</div><h2 style="margin:10px 0 4px">${esc(p.name)}</h2><div class="st">${stars(p.rating)} ${p.rating} (${p.rev.length} reviews) • ${esc(p.brand)}</div>
+ <div style="margin:8px 0"><span class="pr" style="font-size:24px">${money(p.price)}</span><span class="mrp">${money(p.mrp)}</span><span class="off">${dc(p)}% off</span></div><p>${esc(p.desc)}</p><p>${p.stock>0?"✅ In stock ("+p.stock+")":"❌ Out of stock"}</p>
+ ${p.stock>0?`<div class="flex"><button class="b" onclick="add(${p.id})">🛒 Add to Cart</button><button class="b o" onclick="add(${p.id},1,1)">⚡ Buy Now</button></div>`:""}
+ <button class="b o" onclick="wish(${p.id})">${DB.wish.includes(p.id)?"❤️ In Wishlist":"🤍 Add to Wishlist"}</button>
+ ${p.aff?`<button class="b" style="background:#f59e0b" onclick="window.open('${esc(p.aff)}','_blank')">Buy on partner store (affiliate)</button>`:""}</div>
+ <div class="card"><b>Reviews</b>${p.rev.map(r=>`<div class="sp"><span>${esc(r.u)}: ${esc(r.t)}</span><span class="st">${"★".repeat(r.r)}</span></div>`).join("")}
+ <textarea id="rt" placeholder="Apna review likho"></textarea><select id="rr"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select><button class="b s" onclick="review(${p.id})">Submit Review</button></div>
+ <h3>Related Products</h3>${grid(rel)}<h3>You may also like</h3>${grid(sm)}</div>`};
+function review(id){const u=U();if(!u)return go("acc");const t=$("#rt").value.trim();if(!t)return;const p=P(id);p.rev.push({u:u.name,t,r:+$("#rr").value});p.rating=+(p.rev.reduce((a,r)=>a+r.r,0)/p.rev.length).toFixed(1);save();render()}
+function totals(){const sub=DB.cart.reduce((a,c)=>a+P(c.id).price*c.q,0);let cd=0;const c=ST.cp&&DB.coupons[ST.cp];if(c&&sub>=c.min)cd=c.t=="p"?sub*c.v/100:c.v;const u=U(),pt=ST.pts&&u?Math.min(u.pts,sub-cd):0,sh=sub&&sub<499?49:0;return{sub,cd,pt,sh,tot:Math.max(0,sub-cd-pt+sh)}}
+V.cart=()=>{const t=totals();return`<div class="pg"><h3>🛒 My Cart</h3>${DB.cart.map(c=>{const p=P(c.id);return`<div class="card flex"><div class="im" style="width:70px;height:70px;font-size:34px">${p.img?`<img src="${p.img}">`:p.em}</div><div style="flex:1"><b>${esc(p.name)}</b><div>${money(p.price)}</div></div><div class="flex"><button class="b s" onclick="qty(${p.id},-1)">−</button>${c.q}<button class="b s" onclick="qty(${p.id},1)">+</button></div></div>`}).join("")||'<div class="card">Cart khaali hai.</div>'}
+ ${DB.cart.length?`<div class="card"><div class="flex"><input id="cp" placeholder="Coupon (WELCOME10, SAVE200, NOVA50)" value="${ST.cp||""}"><button class="b s" onclick="coupon()">Apply</button></div>
+ <div class="sp"><span>Subtotal</span><span>${money(t.sub)}</span></div><div class="sp"><span>Coupon</span><span>−${money(t.cd)}</span></div><div class="sp"><span>Delivery</span><span>${t.sh?money(t.sh):"FREE"}</span></div><div class="sp"><b>Total</b><b>${money(t.tot+t.pt)}</b></div><button class="b" onclick="go('co')">Checkout</button></div>`:""}</div>`};
+function coupon(){const c=$("#cp").value.trim().toUpperCase();const d=DB.coupons[c];if(!d||totals().sub<d.min){toast("Invalid coupon");ST.cp=null}else{ST.cp=c;toast("Coupon lag gaya 🎉")}render()}
+V.co=()=>{const u=U();if(!u)return V.acc();const t=totals();return`<div class="pg"><h3>Secure Checkout 🔒</h3><div class="card"><b>Delivery Address</b>${u.adr.map((a,i)=>`<label style="display:block;margin:6px 0"><input type="radio" style="width:auto" name="ad" ${ST.adr==i?"checked":""} onchange="ST.adr=${i}"> ${esc(a)}</label>`).join("")}<input id="na" placeholder="Naya address (house, city, PIN, phone)"><button class="b s" onclick="addAdr()">Save address</button></div>
+ <div class="card"><b>Payment</b>${[["cod","💵 Cash on Delivery"],["upi","🏦 UPI"],["gpay","🟢 Google Pay"],["phonepe","🟣 PhonePe"],["card","💳 Credit/Debit Card"]].map(m=>`<label style="display:block;margin:8px 0"><input type="radio" style="width:auto" name="pm" ${ST.pay==m[0]?"checked":""} onchange="ST.pay='${m[0]}'"> ${m[1]}</label>`).join("")}</div>
+ <div class="card"><label><input type="checkbox" style="width:auto" ${ST.pts?"checked":""} onchange="ST.pts=this.checked;render()"> Use reward points (${u.pts} pts = ${money(u.pts)})</label>
+ <div class="sp"><b>Pay</b><b>${money(t.tot)}</b></div><button class="b" onclick="pay()">Place Order</button></div></div>`};
+function addAdr(){const v=$("#na").value.trim();if(!v)return;U().adr.push(v);save();render()}
+function pay(){const u=U(),t=totals();if(!u.adr.length)return toast("Pehle address add karo");const m=ST.pay;
+ if(m=="cod")return mk("COD","Pay on delivery");
+ if(m=="card"){if(CFG.RZP){const s=document.createElement("script");s.src="https://checkout.razorpay.com/v1/checkout.js";s.onload=()=>new Razorpay({key:CFG.RZP,amount:Math.round(t.tot*100),currency:"INR",name:"SHOPNOVA",handler:r=>mk("Card","Paid ("+r.razorpay_payment_id+")")}).open();document.head.appendChild(s);return}
+  return modal(`<h3>Card Payment (Test Mode)</h3><p>Razorpay key set nahi hai, isliye real card charge nahi hoga. CFG.RZP me key daalo.</p><button class="b" onclick="mk('Card','Paid (TEST)')">Continue as Test Payment</button>`)}
+ const link=`upi://pay?pa=${CFG.UPI}&pn=SHOPNOVA&am=${t.tot.toFixed(2)}&cu=INR&tn=SHOPNOVA Order`;
+ modal(`<h3>Pay ${money(t.tot)} via ${m.toUpperCase()}</h3><a href="${link}"><button class="b">Open UPI App</button></a><input id="utr" placeholder="Payment ke baad UTR / Txn ID likho"><button class="b o" onclick="utrDone()">Maine payment kar diya</button>`)}
+function utrDone(){const v=$("#utr").value.trim();if(v.length<6)return toast("Sahi UTR daalo");mk(ST.pay.toUpperCase(),"Paid – UTR "+esc(v)+" (verify)")}
+function mk(pm,ps){cm();const u=U(),t=totals();const o={id:"SN"+Date.now().toString().slice(-8),uid:u.id,items:DB.cart.map(c=>({id:c.id,n:P(c.id).name,q:c.q,p:P(c.id).price,c:P(c.id).cat})),total:t.tot,pm,ps,st:"Placed",adr:u.adr[ST.adr]||u.adr[0],at:Date.now(),ret:""};
+ DB.cart.forEach(c=>P(c.id).stock=Math.max(0,P(c.id).stock-c.q));u.pts=u.pts-t.pt+Math.floor(t.tot/100);DB.orders.unshift(o);DB.cart=[];ST.cp=null;ST.pts=0;save();notify("Order "+o.id+" place ho gaya ✅");go("orders")}
+V.orders=()=>{const u=U();if(!u)return V.acc();const l=DB.orders.filter(o=>o.uid==u.id);return`<div class="pg"><h3>My Orders</h3>${l.map(o=>{const i=STAT.indexOf(o.st);return`<div class="card"><div class="sp"><b>#${o.id}</b><span>${money(o.total)}</span></div><small>${new Date(o.at).toLocaleString()} • ${o.pm} • ${esc(o.ps)}</small>${o.items.map(x=>`<div>${esc(x.n)} × ${x.q}</div>`).join("")}
+ ${i>=0?`<div class="step">${STAT.map((s,j)=>`<div class="${j<=i?"on":""}"><i></i>${s}</div>`).join("")}</div>`:`<p><b>Status: ${o.st}</b></p>`}
+ ${o.st=="Delivered"?`<button class="b o s" onclick="retu('${o.id}')">Return / Refund</button>`:""}${o.st=="Placed"?`<button class="b r s" onclick="cancel('${o.id}')">Cancel</button>`:""}</div>`}).join("")||'<div class="card">Abhi koi order nahi.</div>'}</div>`};
+function retu(id){const r=prompt("Return ka reason?");if(!r)return;const o=DB.orders.find(x=>x.id==id);o.st="Return Requested";o.ret=r;save();notify("Return request bhej di");render()}
+function cancel(id){DB.orders.find(x=>x.id==id).st="Cancelled";save();render()}
+V.wl=()=>`<div class="pg"><h3>❤️ Wishlist</h3>${grid(DB.wish.map(P).filter(Boolean))}</div>`;
+V.cats=()=>`<div class="pg"><h3>All Categories</h3><div class="gr">${CATS.map(c=>`<div class="cat" style="padding:24px" onclick="ST.cat='${c[0]}';ST.q='';go('list')"><i style="font-size:40px">${c[1]}</i>${c[0]}</div>`).join("")}</div></div>`;
+V.acc=()=>{const u=U();if(!u)return`<div class="pg"><div class="card"><h3>Login / Signup</h3><input id="an" placeholder="Name (signup ke liye)"><input id="ae" type="email" placeholder="Email"><input id="ap" type="password" placeholder="Password (min 6)"><input id="ar" placeholder="Referral code (optional)"><button class="b" onclick="login()">Login</button><button class="b o" onclick="signup()">Create Account</button><small>Demo admin: admin@shopnova.com / Admin@123 (pehle login par set hota hai)</small></div>${legal()}</div>`;
+ return`<div class="pg"><div class="card"><h3>👤 ${esc(u.name)}</h3><div>${esc(u.email)}</div><div>🎁 Reward points: <b>${u.pts}</b></div><div>Referral code: <b>${u.ref}</b> (share karo, dono ko 50 pts)</div></div>
+ <div class="card"><b>Saved Addresses</b>${u.adr.map((a,i)=>`<div class="sp"><span>${esc(a)}</span><button class="b r s" onclick="U().adr.splice(${i},1);save();render()">✕</button></div>`).join("")||"<p>Koi address nahi</p>"}<input id="na" placeholder="Naya address"><button class="b s" onclick="addAdr()">Add</button></div>
+ <button class="b" onclick="go('orders')">📦 Orders & Tracking</button><button class="b o" onclick="ai()">🤖 AI Assistant</button><button class="b o" onclick="chat()">💬 Customer Support</button>${u.role=="admin"?'<button class="b" style="background:#111" onclick="go(\'admin\')">⚙️ Admin Dashboard</button>':""}<button class="b r" onclick="DB.session=0;save();go('home')">Logout</button>${legal()}</div>`};
+const legal=()=>`<div class="ad"><a href="#" onclick="doc('p');return false">Privacy Policy</a> • <a href="#" onclick="doc('t');return false">Terms & Conditions</a></div>`;
+function doc(k){modal(k=="p"?`<h3>Privacy Policy</h3><p>SHOPNOVA aapka naam, email, address aur order data sirf order process karne ke liye store karta hai. Passwords hashed store hote hain. Ads (Google AdMob/AdSense) cookies ya advertising ID use kar sakte hain, aapki consent ke saath. Hum data bechte nahi. Data delete karne ke liye ${CFG.SUPPORT} par likho. 13 saal se kam bachon ke liye nahi.</p><button class="b" onclick="cm()">Close</button>`:`<h3>Terms & Conditions</h3><p>1) Prices aur stock badal sakte hain. 2) Delivered orders par 7 din me return request kar sakte ho. 3) Refund original payment method me 5-7 din me. 4) Fake orders ya misuse par account block ho sakta hai. 5) Affiliate links par hum commission kama sakte hain. 6) Sponsored products par "Sponsored" likha hota hai.</p><button class="b" onclick="cm()">Close</button>`)}
+async function signup(){const n=$("#an").value.trim(),e=$("#ae").value.trim().toLowerCase(),p=$("#ap").value,r=$("#ar").value.trim().toUpperCase();if(!n||!e.includes("@")||p.length<6)return toast("Sahi details daalo (password min 6)");if(DB.users.find(u=>u.email==e))return toast("Email already registered");
+ const id=Date.now(),u={id,name:n,email:e,hash:await hash(p),role:"user",pts:0,adr:[],ref:"NOVA"+id.toString(36).slice(-5).toUpperCase()};const rf=r&&DB.users.find(x=>x.ref==r);if(rf){rf.pts+=50;u.pts=50;toast("Referral bonus +50 pts")}DB.users.push(u);DB.session=id;save();askPush();go("home")}
+async function login(){const e=$("#ae").value.trim().toLowerCase(),p=$("#ap").value,h=await hash(p);const u=DB.users.find(x=>x.email==e);if(!u)return toast("Account nahi mila");if(u.role=="admin"&&!u.hash){u.hash=h}if(u.hash!=h)return toast("Galat password");DB.session=u.id;save();askPush();go("home")}
+function askPush(){try{if(window.Notification&&Notification.permission=="default")Notification.requestPermission()}catch(e){}}
+function rewardAd(){modal(`<h3>Rewarded Ad</h3><div class="ad" style="padding:50px">Demo ad – real rewarded ad AdMob se APK me aayega</div><button class="b" id="rb" disabled>Wait 5s</button>`);let t=5;const iv=setInterval(()=>{t--;const b=$("#rb");if(!b)return clearInterval(iv);if(t>0)b.textContent="Wait "+t+"s";else{clearInterval(iv);b.disabled=false;b.textContent="Claim 20 pts";b.onclick=()=>{const u=U();if(!u){cm();return go("acc")}u.pts+=20;save();cm();toast("+20 reward points 🎉")}}},1000)}
+/* ---------- AI + support chat ---------- */
+function ai(){modal(`<h3>🤖 AI Shopping Assistant</h3><div id="lg"><div class="msg bot">Hi! Bolo: "mobile under 20000" ya "gift for fitness".</div></div><div class="flex"><input id="ai" placeholder="Kya chahiye?" onkeydown="if(event.key=='Enter')aiSend()"><button class="b s" onclick="aiSend()">Send</button></div>`)}
+function aiSend(){const q=$("#ai").value.trim();if(!q)return;$("#ai").value="";const lg=$("#lg"),l=q.toLowerCase();lg.innerHTML+=`<div class="msg me">${esc(q)}</div>`;const m=l.match(/(\d[\d,]*)/);const mx=m?+m[1].replace(/,/g,""):0;
+ const kw={fitness:"Sports",gym:"Sports",phone:"Mobiles",mobile:"Mobiles",laptop:"Electronics",tv:"Electronics",shoe:"Shoes",watch:"Watches",makeup:"Beauty",kitchen:"Home & Kitchen",dress:"Fashion",shirt:"Fashion"};let cat="";for(const k in kw)if(l.includes(k))cat=kw[k];
+ let r=DB.products.filter(p=>(!cat||p.cat==cat)&&(!mx||p.price<=mx)&&(cat||mx||l.split(" ").some(w=>w.length>2&&(p.name+p.brand).toLowerCase().includes(w)))).sort((a,b)=>b.rating-a.rating).slice(0,4);
+ lg.innerHTML+=`<div class="msg bot">${r.length?"Ye best options hain:":"Kuch match nahi mila, category ya budget batao."}${r.map(p=>`<div class="sp" style="cursor:pointer" onclick="go('p',${p.id})"><span>${p.em} ${esc(p.name)}</span><b>${money(p.price)}</b></div>`).join("")}</div>`}
+function chat(){modal(`<h3>💬 Customer Support</h3><div id="lg"><div class="msg bot">Namaste! Order, payment, refund ya delivery ke baare me puchho.</div></div><div class="flex"><input id="ci" placeholder="Message likho" onkeydown="if(event.key=='Enter')chSend()"><button class="b s" onclick="chSend()">Send</button></div>`)}
+function chSend(){const q=$("#ci").value.trim();if(!q)return;$("#ci").value="";const l=q.toLowerCase();$("#lg").innerHTML+=`<div class="msg me">${esc(q)}</div>`;
+ const a=l.includes("refund")?"Return request Orders se karo. Refund 5-7 din me aata hai.":l.includes("order")||l.includes("track")?"Orders section me tracking dikhti hai.":l.includes("pay")?"UPI, GPay, PhonePe, Card aur COD available hain.":l.includes("deliver")?"Delivery 3-7 din me hoti hai.":"Humari team "+CFG.SUPPORT+" se 24 ghante me contact karegi.";
+ setTimeout(()=>{$("#lg").innerHTML+=`<div class="msg bot">${a}</div>`},500)}
+/* ---------- admin ---------- */
+V.admin=()=>{const u=U();if(!u||u.role!="admin")return V.acc();const T=ST.tab,rev=DB.orders.filter(o=>!["Cancelled","Refunded"].includes(o.st)).reduce((a,o)=>a+o.total,0);
+ const tabs=["products","orders","users","sales","banners"].map(t=>`<button class="b s ${T==t?"":"o"}" onclick="ST.tab='${t}';render()">${t}</button>`).join("");let b="";
+ if(T=="products")b=`<button class="b" onclick="pform()">+ Add Product</button>`+DB.products.map(p=>`<div class="card sp"><span>${p.em} ${esc(p.name)}<br><small>${money(p.price)} (MRP ${money(p.mrp)}) • stock ${p.stock}</small></span><span class="flex"><button class="b s" onclick="pform(${p.id})">Edit</button><button class="b r s" onclick="if(confirm('Delete?')){DB.products=DB.products.filter(x=>x.id!=${p.id});save();render()}">Del</button></span></div>`).join("");
+ if(T=="orders")b=DB.orders.map(o=>`<div class="card"><b>#${o.id}</b> ${money(o.total)} • ${o.pm} • ${esc(o.ps)}<br><small>${esc(o.adr||"")}${o.ret?" • Return: "+esc(o.ret):""}</small><select onchange="setSt('${o.id}',this.value)">${[...STAT,"Return Requested","Refunded","Cancelled"].map(s=>`<option ${o.st==s?"selected":""}>${s}</option>`).join("")}</select></div>`).join("")||"<p>No orders</p>";
+ if(T=="users")b=`<table><tr><th>Name</th><th>Email</th><th>Pts</th><th></th></tr>${DB.users.map(x=>`<tr><td>${esc(x.name)}</td><td>${esc(x.email)}</td><td>${x.pts}</td><td>${x.role=="admin"?"admin":`<button class="b r s" onclick="DB.users=DB.users.filter(y=>y.id!=${x.id});save();render()">Del</button>`}</td></tr>`).join("")}</table>`;
+ if(T=="sales"){const by={};DB.orders.forEach(o=>{if(!["Cancelled","Refunded"].includes(o.st))o.items.forEach(i=>by[i.c]=(by[i.c]||0)+i.p*i.q)});const mx=Math.max(1,...Object.values(by));b=`<div class="card"><div class="sp"><b>Revenue</b><b>${money(rev)}</b></div><div class="sp"><span>Orders</span><span>${DB.orders.length}</span></div><div class="sp"><span>Users</span><span>${DB.users.length}</span></div></div>`+Object.entries(by).map(([k,v])=>`<div>${k} ${money(v)}<div class="bar" style="width:${v/mx*100}%"></div></div>`).join("")}
+ if(T=="banners")b=DB.banners.map((x,i)=>`<div class="card sp"><span>${x.em} ${esc(x.t)}</span><button class="b r s" onclick="DB.banners.splice(${i},1);save();render()">Del</button></div>`).join("")+`<div class="card"><input id="bt" placeholder="Banner title"><input id="bs" placeholder="Subtitle"><input id="be" placeholder="Emoji" value="🎉"><button class="b" onclick="addB()">Add Banner</button></div>`;
+ return`<div class="pg"><h3>⚙️ Admin Dashboard</h3><div class="tb">${tabs}</div>${b}</div>`};
+function setSt(id,s){const o=DB.orders.find(x=>x.id==id);o.st=s;save();notify("Order #"+id+" → "+s)}
+function addB(){const t=$("#bt").value.trim();if(!t)return;DB.banners.push({t,s:$("#bs").value,em:$("#be").value||"🎉",c:"#6d28d9,#a855f7"});save();render()}
+let imgData="";
+function pform(id){const p=id?P(id):{name:"",cat:CATS[0][0],em:"🛍️",price:"",mrp:"",brand:"",stock:20,desc:"",aff:"",spons:false};imgData=p.img||"";modal(`<h3>${id?"Edit":"Add"} Product</h3><input id="f1" placeholder="Name" value="${esc(p.name)}"><select id="f2">${CATS.map(c=>`<option ${p.cat==c[0]?"selected":""}>${c[0]}</option>`).join("")}</select><input id="f3" placeholder="Brand" value="${esc(p.brand)}"><div class="flex"><input id="f4" type="number" placeholder="Sale price" value="${p.price}"><input id="f5" type="number" placeholder="MRP" value="${p.mrp}"></div><div class="flex"><input id="f6" type="number" placeholder="Stock" value="${p.stock}"><input id="f7" placeholder="Emoji" value="${p.em}"></div><textarea id="f8" placeholder="Description">${esc(p.desc)}</textarea><input id="f9" placeholder="Affiliate URL (optional)" value="${esc(p.aff||"")}"><label><input type="checkbox" id="fa" style="width:auto" ${p.spons?"checked":""}> Sponsored placement</label><input type="file" accept="image/*" onchange="upImg(this)"><button class="b" onclick="psave(${id||0})">Save</button>`)}
+function upImg(el){const f=el.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{const c=document.createElement("canvas"),s=Math.min(1,400/i.width);c.width=i.width*s;c.height=i.height*s;c.getContext("2d").drawImage(i,0,0,c.width,c.height);imgData=c.toDataURL("image/jpeg",.7);toast("Image ready")};i.src=r.result};r.readAsDataURL(f)}
+function psave(id){const n=$("#f1").value.trim(),pr=+$("#f4").value,mrp=+$("#f5").value||pr;if(!n||!pr)return toast("Name aur price zaroori");const d={name:n,cat:$("#f2").value,brand:$("#f3").value,price:pr,mrp:Math.max(mrp,pr),stock:+$("#f6").value,em:$("#f7").value||"🛍️",desc:$("#f8").value,aff:$("#f9").value,spons:$("#fa").checked,img:imgData};
+ if(id)Object.assign(P(id),d);else DB.products.push({id:Date.now(),rating:4,rev:[],at:Date.now(),...d});save();cm();render()}
+/* ---------- shell ---------- */
+function render(){const nav=[["home","🏠","Home"],["cats","▦","Categories"],["cart","🛒","Cart"],["wl","❤️","Wishlist"],["acc","👤","Account"]];const cur=["list","p"].includes(ST.v)?"cats":ST.v=="co"?"cart":["orders","admin"].includes(ST.v)?"acc":ST.v;
+ $("#app").innerHTML=`<div class="hd"><div class="logo" onclick="go('home')">🛍 SHOP<b>NOVA</b> <small style="font-weight:400;font-size:11px;opacity:.85">Everything You Love, One Shopping Place</small></div><div class="sb"><input id="q" placeholder="Search products, brands…" value="${esc(ST.q)}" onkeydown="if(event.key=='Enter')search(this.value)"><button onclick="search($('#q').value)">🔍</button></div></div>${(V[ST.v]||V.home)()}<div class="nav">${nav.map(n=>`<div class="${cur==n[0]?"a":""}" onclick="go('${n[0]}')"><i>${n[1]}</i>${n[2]}${n[0]=="cart"&&cartN()?`<sup>${cartN()}</sup>`:""}</div>`).join("")}</div>`}
+load();render();
+</script></body></html>
