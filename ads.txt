@@ -1,0 +1,2 @@
+# AdSense approve hone ke baad niche wali line me apna pub ID daalo aur '#' hatao:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
