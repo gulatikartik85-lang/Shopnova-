@@ -1,11 +1,6 @@
-<div align="center">
+# SHOPNOVA
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Everything You Love, One Shopping Place.
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+GitHub Pages: Settings -> Pages -> Branch: main -> Save.
+Config (UPI ID, Razorpay key, support email) index.html ke upar CFG me hai.
