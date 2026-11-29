@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://gulatikartik85-lang.github.io/Dreamworld-ai/sitemap.xml

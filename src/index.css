@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  html.easy-read {
+    font-size: 18px;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.ab-accent-gradient {
+  background: linear-gradient(135deg, #6d28d9, #2563eb);
+}
+
+.ab-hero-surface {
+  background:
+    radial-gradient(600px circle at 8% 14%, rgba(109, 40, 217, 0.07), transparent 62%),
+    radial-gradient(560px circle at 92% 18%, rgba(37, 99, 235, 0.07), transparent 60%),
+    #ffffff;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
